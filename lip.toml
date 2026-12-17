@@ -1,0 +1,15 @@
+format = 4
+id = "github.com/M-yer/bedrock-mcp-mod"
+version = "0.1.2"
+
+[info]
+name = "BedrockMCP"
+description = "Let Claude or another MCP client read and play your Minecraft Bedrock world over Wi-Fi."
+tags = ["native"]
+logo = "https://projects.1mayer.com/bedrock-mcp.webp"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+preserve = ["mods/BedrockMCP/config/config.json"]
+assets = [{ type = "mcmod", urls = ["https://github.com/M-yer/bedrock-mcp-mod/releases/download/v{{version}}/BedrockMCP.mcmod"] }]
